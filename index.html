@@ -100,6 +100,38 @@ footer{background:var(--dark-ui);color:rgba(255,255,255,.4);text-align:center;fo
 <script>
 const REPORTS = [
   {
+    month: "April 2026",
+    org: "Seven Generations Leadership, Inc.",
+    summary: "April was a great month. We kicked off the TED* Foundations and 3VQ Certification courses this month. We are using other facilitators. We wrapped our brand messaging sprint. We're working on the website and making progress on it. Eric and I attended a conference. Eric and I are making a trip to Dallas in May to meet some key people. The assessment is progressing.",
+    goals: [
+      { area:"Product Development", goal:"Finish new Outline for 3VQ Certification", owner:"Daniel / Jim / Jennifer", target:"Complete", actual:"Jim, Jennifer, and Donna created a 4-day outline of the certification. We had 9 people in the class.", status:"complete", commentary:"Successful 4-day run through in April. Goal is to design the new course by June/July." },
+      { area:"Product Development", goal:"Build algorithm and test assessment in new platform", owner:"Daniel / Michael", target:"", actual:"Algorithm built", status:"in-progress", commentary:"Need to refine algorithm." },
+      { area:"Product Development", goal:"Identify categories of tools and build 5-6", owner:"Barry / Daniel", target:"Complete", actual:"", status:"complete", commentary:"" },
+      { area:"Product Development", goal:"Design the May Healthcare workshop", owner:"Daniel / Barry / Heather", target:"Complete", actual:"42 responses", status:"complete", commentary:"Carry forward from March." },
+      { area:"Product Development", goal:"Create a formal outline for Leader as Coach", owner:"Donna / Julie", target:"150 responses", actual:"12", status:"in-progress", commentary:"Carry forward. Need outreach plan." },
+      { area:"Sales & Programs", goal:"Organizational partnerships — Goal: 2 deals closed, 3 proposals", owner:"Daniel / Donna / Eric", target:"17", actual:"4", status:"in-progress", commentary:"Close 3 conversations in pipeline." },
+      { area:"Sales & Programs", goal:"Weekly prospect meetings — Goal: 5/week", owner:"Daniel / Eric", target:"7", actual:"6 people", status:"complete", commentary:"Close 2 pending decisions." },
+      { area:"Sales & Programs", goal:"Personal invitations to May workshop — Goal: 100 invites, 15 registered, 10 paying", owner:"Whole team", target:"5 per week", actual:"5.2/week avg", status:"on-track", commentary:"Maintain cadence." },
+      { area:"Sales & Programs", goal:"CRM Updates — Deal board updated Fridays; sequences for Inbound, Outbound, and Warm leads", owner:"Whole team", target:"15", actual:"7", status:"in-progress", commentary:"" },
+      { area:"Community & Courses", goal:"Fill course seats for Foundations and 3VQ — Goal: Foundations (22), 3VQ (8)", owner:"Daniel / Donna / Martha / Jim", target:"1 in progress", actual:"Complete", status:"complete", commentary:"" },
+      { area:"Community & Courses", goal:"3VQ CoP renewals — Goal: 10", owner:"Daniel / Martha", target:"1 webinar", actual:"Complete", status:"complete", commentary:"" },
+      { area:"Community & Courses", goal:"Full transition from Mighty Networks to Circle w/ communication plan", owner:"Martha", target:"Complete", actual:"Complete", status:"complete", commentary:"" },
+      { area:"Community & Courses", goal:"Schedule May/June assessment trainings", owner:"Daniel / Martha / Michael", target:"Complete", actual:"In progress", status:"in-progress", commentary:"" },
+      { area:"Community & Courses", goal:"Send details for September in-person gathering", owner:"Martha / Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Carry forward from March." },
+      { area:"Marketing", goal:"Wrap up Brand Messaging Sprint", owner:"S-team / Hootie", target:"Complete", actual:"Complete", status:"complete", commentary:"Role assignments documented and shared with team." },
+      { area:"Marketing", goal:"Draft pitch deck and sales narrative, including what a partnership would look like", owner:"Eric / Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Monthly cadence set — 2nd Tuesday of each month." },
+      { area:"Marketing", goal:"Create full layout for website", owner:"Lana / Daniel / Subcontractor", target:"", actual:"", status:"not-started", commentary:"" },
+      { area:"Marketing", goal:"Figure out social media accounts", owner:"Martha", target:"", actual:"", status:"not-started", commentary:"" },
+      { area:"Marketing", goal:"Pull together all contacts into a master file for mailing list", owner:"Martha / Daniel", target:"", actual:"", status:"not-started", commentary:"" },
+      { area:"Operations & People", goal:"Design internship and onboarding for Orion Kaufusi", owner:"Daniel", target:"", actual:"", status:"not-started", commentary:"" },
+      { area:"Operations & People", goal:"Delegate more responsibility to Martha and Eric", owner:"Daniel", target:"", actual:"", status:"not-started", commentary:"" },
+      { area:"Finances", goal:"Revenue Goal: $33,822", owner:"All", target:"$33,822", actual:"", status:"not-started", commentary:"" }
+    ],
+    nextMonth: null,
+    nextMonthGoals: [],
+    financials: { note:"Financial data will be added once actuals are available.", rows:[] }
+  },
+  {
     month: "March 2026",
     org: "Seven Generations Leadership, Inc.",
     summary: "March marked a foundational month as we aligned the team around shared priorities and launched key infrastructure. Product work is underway on the TED* Sandbox. Sales pipeline is being built. CRM selection is complete and Pipedrive is live with initial contacts.",
@@ -215,130 +247,4 @@ const STATUS_META = {
   "not-started": {cls:"status-not-started", label:"— Not Started"}
 };
 
-function badge(s){const m=STATUS_META[s]||STATUS_META["not-started"];return`<span class="status ${m.cls}">${m.label}</span>`;}
-function clear(id){document.getElementById(id).innerHTML="";}
-
-function renderByArea(goals, container, renderFn) {
-  const areas=[...new Set(goals.map(g=>g.area))];
-  areas.forEach(area=>{
-    const grp=document.createElement("div");
-    grp.className="area-group";
-    grp.innerHTML=`<div class="area-label">${area}</div>`;
-    goals.filter(g=>g.area===area).forEach((g,i)=>grp.appendChild(renderFn(g,i)));
-    container.appendChild(grp);
-  });
-}
-
-function goalCard(g,i){
-  const el=document.createElement("div");
-  el.className="goal-card"+(i%2===1?" alt":"");
-  el.innerHTML=`
-    <div>
-      <div class="goal-title">${g.goal}</div>
-      <div class="goal-meta">
-        <span>👤 ${g.owner}</span>
-        <span>🎯 ${g.target}</span>
-        ${g.actual?`<span>📊 ${g.actual}</span>`:""}
-      </div>
-      ${g.commentary?`<div class="goal-commentary">${g.commentary}</div>`:""}
-    </div>
-    <div>${badge(g.status)}</div>`;
-  return el;
-}
-
-function planCard(g,i){
-  const el=document.createElement("div");
-  el.className="plan-card"+(i%2===1?" alt":"");
-  el.innerHTML=`
-    <div class="plan-left">
-      <div class="plan-title">${g.goal}</div>
-      <div class="plan-meta"><span>👤 ${g.owner}</span></div>
-      ${g.notes?`<div class="plan-notes">${g.notes}</div>`:""}
-    </div>
-    <div class="plan-target">🎯 ${g.target}</div>`;
-  return el;
-}
-
-const ALL_MONTHS = buildAllMonths();
-
-function loadReport(month) {
-  const r = ALL_MONTHS.find(x=>x.month===month) || ALL_MONTHS[0];
-
-  document.getElementById("hero-month").textContent = r.month;
-  document.getElementById("hero-title").innerHTML =
-    `${r.month} Executive Monthly <span style="color:var(--accent)">Report.</span>`;
-  document.getElementById("hero-summary").textContent = r.planned
-    ? "These are the goals planned for this month. Results and commentary will appear here once the month's report is submitted."
-    : r.summary;
-  document.getElementById("footer-text").textContent =
-    `${r.org}  ·  Prepared by Daniel Rellaford, CEO  ·  ${r.month}`;
-
-  clear("stat-strip");
-  if (r.planned) {
-    const d=document.createElement("div");d.className="stat-box";
-    d.innerHTML=`<div class="num">${r.goals.length}</div><div class="lbl">Goals Planned</div>`;
-    document.getElementById("stat-strip").appendChild(d);
-  } else {
-    const counts={complete:0,"on-track":0,"in-progress":0,"at-risk":0};
-    r.goals.forEach(g=>{if(counts[g.status]!==undefined)counts[g.status]++;});
-    [{num:r.goals.length,label:"Total Goals",accent:false},
-     {num:counts.complete,label:"Complete",accent:true},
-     {num:counts["in-progress"],label:"In Progress",accent:false},
-     {num:counts["at-risk"],label:"At Risk",accent:false}
-    ].forEach(s=>{
-      const d=document.createElement("div");d.className="stat-box";
-      d.innerHTML=`<div class="num">${s.accent?`<span class="accent">${s.num}</span>`:s.num}</div><div class="lbl">${s.label}</div>`;
-      document.getElementById("stat-strip").appendChild(d);
-    });
-  }
-
-  clear("goals-body");
-  document.getElementById("goals-heading").textContent = r.planned ? "Planned Goals" : "Goals & Progress";
-  if (r.planned) {
-    const banner=document.createElement("div");
-    banner.className="planned-banner";
-    banner.innerHTML=`📋 Planned view &nbsp;<span>— Actuals and results will appear here once the ${r.month} report is submitted.</span>`;
-    document.getElementById("goals-body").appendChild(banner);
-    renderByArea(r.goals, document.getElementById("goals-body"), planCard);
-  } else {
-    renderByArea(r.goals, document.getElementById("goals-body"), goalCard);
-  }
-
-  document.getElementById("fin-note").textContent = r.financials.note || "";
-  clear("fin-body");
-  if (r.financials.rows && r.financials.rows.length) {
-    const tbl=document.createElement("table");tbl.className="fin-table";
-    tbl.innerHTML=`<thead><tr><th>Category</th><th>Budget</th><th>Actual</th><th>Variance</th><th>Notes</th></tr></thead>`;
-    const tbody=document.createElement("tbody");
-    r.financials.rows.forEach(row=>{
-      const tr=document.createElement("tr");
-      if(row.total)tr.classList.add("total");
-      tr.innerHTML=`<td>${row.category}</td><td>${row.budget||"—"}</td><td>${row.actual||"—"}</td><td>${row.variance||"—"}</td><td>${row.notes||""}</td>`;
-      tbody.appendChild(tr);
-    });
-    tbl.appendChild(tbody);
-    document.getElementById("fin-body").appendChild(tbl);
-  }
-
-  document.getElementById("month-select").value = month;
-}
-
-const sel=document.getElementById("month-select");
-ALL_MONTHS.forEach(r=>{
-  const opt=document.createElement("option");
-  opt.value=r.month;
-  opt.textContent=r.month+(r.planned?" (Planned)":"");
-  sel.appendChild(opt);
-});
-
-loadReport(ALL_MONTHS[0].month);
-
-const navLinks=document.querySelectorAll(".nav-pills a");
-window.addEventListener("scroll",()=>{
-  const fin=document.getElementById("financials");
-  const current=fin&&window.scrollY>=fin.offsetTop-130?"financials":"goals";
-  navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+current));
-},{passive:true});
-</script>
-</body>
-</html>
+function badge(s){const m=STATUS_
