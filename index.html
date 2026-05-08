@@ -9,12 +9,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  color-scheme: light;
   --accent:     #00A6E2;
   --primary:    #374A5B;
   --dark-ui:    #2B3C4B;
   --body-text:  #4F677A;
-  --navy:       #073763;
   --white:      #FFFFFF;
   --off-white:  #F9F9F9;
   --light-gray: #DCE1E4;
@@ -24,59 +22,49 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:var(--font-b);background:var(--off-white);color:var(--body-text);font-size:15px;line-height:1.6;}
 
-.site-header{background:var(--dark-ui);padding:1rem 2.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;gap:1rem;}
+.site-header{background:var(--dark-ui);padding:.85rem 2.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;gap:1rem;}
 .brand{font-family:var(--font-h);color:#fff;font-size:1rem;font-weight:400;white-space:nowrap;}
 .brand span{color:var(--accent);}
-.month-switcher{display:flex;align-items:center;gap:0.6rem;}
+.month-switcher{display:flex;align-items:center;gap:.6rem;}
 .month-switcher label{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.5);white-space:nowrap;}
-.month-switcher select{font-family:var(--font-b);font-size:.8rem;font-weight:600;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:.35rem 2rem .35rem .9rem;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='rgba(255,255,255,0.6)' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .75rem center;transition:background .15s,border-color .15s;}
-.month-switcher select:hover{background-color:rgba(255,255,255,.18);border-color:var(--accent);}
+.month-switcher select{font-family:var(--font-b);font-size:.8rem;font-weight:600;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:50px;padding:.35rem 2rem .35rem .9rem;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='rgba(255,255,255,0.6)' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .75rem center;}
 .month-switcher select option{background:var(--dark-ui);color:#fff;}
 
-.hero{background:var(--primary);padding:2.8rem 2.5rem 2.2rem;color:#fff;}
-.hero-inner{max-width:860px;margin:0 auto;}
-.hero .month-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:.5rem;}
-.hero h1{font-family:var(--font-h);font-size:2.1rem;font-weight:400;color:#fff;line-height:1.2;margin-bottom:1rem;}
-.hero p{font-size:.93rem;color:rgba(255,255,255,.82);max-width:680px;line-height:1.75;}
+.hero{background:var(--primary);padding:2.6rem 2.5rem 2.2rem;color:#fff;}
+.hero-inner{max-width:880px;margin:0 auto;}
+.hero .month-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:.4rem;}
+.hero h1{font-family:var(--font-h);font-size:2rem;font-weight:400;color:#fff;line-height:1.2;margin-bottom:.9rem;}
+.hero p{font-size:.93rem;color:rgba(255,255,255,.82);max-width:700px;line-height:1.75;}
+.plan-badge{display:inline-block;background:rgba(0,166,226,.2);border:1px solid rgba(0,166,226,.4);color:var(--accent);font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:.2rem .7rem;border-radius:50px;margin-bottom:.75rem;}
 
-.planned-banner{background:rgba(0,166,226,.12);border:1px solid rgba(0,166,226,.35);border-radius:8px;padding:.75rem 1.1rem;margin-bottom:1.6rem;font-size:.83rem;color:var(--accent);font-weight:600;}
-.planned-banner span{font-weight:400;color:var(--body-text);}
-
-.nav-pills{background:var(--white);border-bottom:1px solid var(--light-gray);padding:.65rem 2.5rem;display:flex;gap:.5rem;flex-wrap:wrap;position:sticky;top:54px;z-index:90;}
-.nav-pills a{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;padding:.3rem .85rem;border-radius:50px;background:var(--off-white);color:var(--body-text);border:1px solid var(--light-gray);transition:background .15s,color .15s;}
+.nav-pills{background:var(--white);border-bottom:1px solid var(--light-gray);padding:.6rem 2.5rem;display:flex;gap:.5rem;flex-wrap:wrap;position:sticky;top:52px;z-index:90;}
+.nav-pills a{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;padding:.28rem .85rem;border-radius:50px;background:var(--off-white);color:var(--body-text);border:1px solid var(--light-gray);transition:background .15s,color .15s;}
 .nav-pills a:hover,.nav-pills a.active{background:var(--accent);color:#fff;border-color:var(--accent);}
 
 .section{padding:2.4rem 2.5rem;}
 .section:nth-child(odd){background:var(--white);}
 .section:nth-child(even){background:var(--off-white);}
-.section-inner{max-width:860px;margin:0 auto;}
-.section h2{font-family:var(--font-h);font-size:1.4rem;font-weight:400;color:var(--primary);margin-bottom:1.4rem;padding-bottom:.55rem;border-bottom:2px solid var(--light-gray);}
+.section-inner{max-width:880px;margin:0 auto;}
+.section h2{font-family:var(--font-h);font-size:1.35rem;font-weight:400;color:var(--primary);margin-bottom:1.4rem;padding-bottom:.5rem;border-bottom:2px solid var(--light-gray);}
 
 .stat-strip{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem;}
-.stat-box{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.9rem 1.2rem;flex:1;min-width:120px;text-align:center;}
-.stat-box .num{font-family:var(--font-h);font-size:1.9rem;color:var(--primary);line-height:1;margin-bottom:.25rem;}
+.stat-box{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.85rem 1.2rem;flex:1;min-width:110px;text-align:center;}
+.stat-box .num{font-family:var(--font-h);font-size:1.85rem;color:var(--primary);line-height:1;margin-bottom:.2rem;}
 .stat-box .num .accent{color:var(--accent);}
-.stat-box .lbl{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--body-text);}
+.stat-box .lbl{font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--body-text);}
 
-.area-group{margin-bottom:1.8rem;}
-.area-label{font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);margin-bottom:.65rem;}
+.area-group{margin-bottom:2rem;}
+.area-label{font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);margin-bottom:.65rem;border-left:3px solid var(--accent);padding-left:.6rem;}
 
-.goal-card{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.9rem 1.1rem;margin-bottom:.5rem;display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:start;}
+/* ACTUALS — April */
+.goal-card{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.9rem 1.1rem;margin-bottom:.5rem;display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;align-items:start;}
 .goal-card.alt{background:var(--off-white);}
 .goal-title{font-size:.86rem;font-weight:600;color:var(--primary);line-height:1.4;}
-.goal-meta{font-size:.73rem;color:var(--body-text);margin-top:.2rem;}
-.goal-meta span{margin-right:1rem;}
-.goal-commentary{font-size:.8rem;color:var(--body-text);margin-top:.4rem;line-height:1.55;grid-column:1/-1;padding-top:.4rem;border-top:1px solid var(--light-gray);}
-
-.plan-card{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.85rem 1.1rem;margin-bottom:.5rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;}
-.plan-card.alt{background:var(--off-white);}
-.plan-left{flex:1;}
-.plan-title{font-size:.86rem;font-weight:600;color:var(--primary);line-height:1.4;}
-.plan-meta{font-size:.73rem;color:var(--body-text);margin-top:.2rem;}
-.plan-notes{font-size:.78rem;color:var(--body-text);margin-top:.35rem;font-style:italic;}
-.plan-target{font-size:.75rem;font-weight:700;color:var(--dark-ui);background:var(--light-gray);padding:.2rem .65rem;border-radius:50px;white-space:nowrap;align-self:center;}
-
-.status{font-size:.68rem;font-weight:700;padding:.2rem .7rem;border-radius:50px;white-space:nowrap;text-transform:uppercase;letter-spacing:.06em;}
+.goal-meta{font-size:.72rem;color:var(--body-text);margin-top:.15rem;display:flex;flex-wrap:wrap;gap:.1rem .8rem;}
+.goal-meta .meta-item{white-space:nowrap;}
+.goal-meta .meta-item strong{color:var(--primary);}
+.goal-commentary{font-size:.79rem;color:var(--body-text);margin-top:.4rem;line-height:1.55;grid-column:1/-1;padding-top:.4rem;border-top:1px solid var(--light-gray);}
+.status{font-size:.67rem;font-weight:700;padding:.2rem .65rem;border-radius:50px;white-space:nowrap;text-transform:uppercase;letter-spacing:.06em;}
 .status-complete   {background:#E6F7F0;color:#1A7F4B;}
 .status-on-track   {background:#E6F7F0;color:#1A7F4B;}
 .status-in-progress{background:#FFF8E1;color:#B07C00;}
@@ -84,122 +72,98 @@ body{font-family:var(--font-b);background:var(--off-white);color:var(--body-text
 .status-carry      {background:#EEF2FF;color:#3949AB;}
 .status-not-started{background:var(--light-gray);color:var(--body-text);}
 
+/* PLAN — May */
+.plan-card{background:var(--white);border:1px solid var(--light-gray);border-radius:8px;padding:.95rem 1.1rem;margin-bottom:.5rem;}
+.plan-card.alt{background:var(--off-white);}
+.plan-card-header{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:.35rem;}
+.plan-goal-title{font-size:.86rem;font-weight:600;color:var(--primary);line-height:1.4;flex:1;}
+.plan-team{font-size:.67rem;font-weight:600;color:var(--body-text);background:var(--off-white);border:1px solid var(--light-gray);border-radius:50px;padding:.18rem .65rem;white-space:nowrap;flex-shrink:0;}
+.plan-card.alt .plan-team{background:var(--white);}
+.plan-subgoals{font-size:.78rem;color:var(--body-text);line-height:1.55;margin-bottom:.7rem;padding-bottom:.6rem;border-bottom:1px solid var(--light-gray);}
+.progress-group{display:flex;flex-direction:column;gap:.3rem;}
+.progress-row{display:flex;align-items:center;gap:.6rem;}
+.prog-label{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--body-text);width:40px;flex-shrink:0;}
+.prog-track{flex:1;height:7px;background:var(--light-gray);border-radius:4px;overflow:hidden;}
+.prog-fill{height:100%;border-radius:4px;}
+.prog-target-fill{background:rgba(0,166,226,.32);}
+.prog-actual-fill{background:var(--accent);}
+.prog-value{font-size:.72rem;font-weight:700;color:var(--primary);min-width:56px;text-align:right;flex-shrink:0;}
+.prog-value.empty{color:var(--body-text);font-weight:400;}
+
+/* Financials */
+.fin-placeholder{background:var(--white);border:1px dashed var(--light-gray);border-radius:8px;padding:1.8rem;text-align:center;}
+.fin-placeholder .fin-icon{font-size:1.8rem;margin-bottom:.5rem;}
+.fin-placeholder p{font-size:.83rem;color:var(--body-text);font-style:italic;}
+.fin-placeholder p strong{color:var(--primary);font-style:normal;display:block;margin-bottom:.3rem;}
 .fin-table{width:100%;border-collapse:collapse;font-size:.83rem;}
-.fin-table th{background:var(--dark-ui);color:#fff;font-weight:600;font-size:.69rem;text-transform:uppercase;letter-spacing:.08em;padding:.55rem .9rem;text-align:left;}
+.fin-table th{background:var(--dark-ui);color:#fff;font-weight:600;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;padding:.55rem .9rem;text-align:left;}
 .fin-table td{padding:.5rem .9rem;border-bottom:1px solid var(--light-gray);color:var(--body-text);}
 .fin-table tr.total td{background:var(--light-gray);font-weight:700;color:var(--primary);}
-.fin-table tr:nth-child(even) td{background:var(--off-white);}
-.fin-table tr.total:nth-child(even) td{background:var(--light-gray);}
-.fin-note{font-size:.86rem;color:var(--body-text);font-style:italic;}
 
 footer{background:var(--dark-ui);color:rgba(255,255,255,.4);text-align:center;font-size:.7rem;padding:1.1rem;letter-spacing:.05em;}
+@media(max-width:600px){
+  .site-header,.hero,.nav-pills,.section{padding-left:1.2rem;padding-right:1.2rem;}
+  .hero h1{font-size:1.55rem;}
+  .plan-card-header{flex-direction:column;gap:.4rem;}
+}
 </style>
 </head>
 <body>
 
 <script>
-const REPORTS = [
+var REPORTS = [
   {
-    month: "April 2026",
-    org: "Seven Generations Leadership, Inc.",
-    summary: "April was a great month. We kicked off the TED* Foundations and 3VQ Certification courses this month. We are using other facilitators. We wrapped our brand messaging sprint. We're working on the website and making progress on it. Eric and I attended a conference. Eric and I are making a trip to Dallas in May to meet some key people. The assessment is progressing.",
-    goals: [
-      { area:"Product Development", goal:"Finish new Outline for 3VQ Certification", owner:"Daniel / Jim / Jennifer", target:"Complete", actual:"Jim, Jennifer, and Donna created a 4-day outline of the certification. We had 9 people in the class.", status:"complete", commentary:"Successful 4-day run through in April. Goal is to design the new course by June/July." },
-      { area:"Product Development", goal:"Build algorithm and test assessment in new platform", owner:"Daniel / Michael", target:"", actual:"Algorithm built", status:"in-progress", commentary:"Need to refine algorithm." },
-      { area:"Product Development", goal:"Identify categories of tools and build 5-6", owner:"Barry / Daniel", target:"Complete", actual:"", status:"complete", commentary:"" },
-      { area:"Product Development", goal:"Design the May Healthcare workshop", owner:"Daniel / Barry / Heather", target:"Complete", actual:"42 responses", status:"complete", commentary:"Carry forward from March." },
-      { area:"Product Development", goal:"Create a formal outline for Leader as Coach", owner:"Donna / Julie", target:"150 responses", actual:"12", status:"in-progress", commentary:"Carry forward. Need outreach plan." },
-      { area:"Sales & Programs", goal:"Organizational partnerships — Goal: 2 deals closed, 3 proposals", owner:"Daniel / Donna / Eric", target:"17", actual:"4", status:"in-progress", commentary:"Close 3 conversations in pipeline." },
-      { area:"Sales & Programs", goal:"Weekly prospect meetings — Goal: 5/week", owner:"Daniel / Eric", target:"7", actual:"6 people", status:"complete", commentary:"Close 2 pending decisions." },
-      { area:"Sales & Programs", goal:"Personal invitations to May workshop — Goal: 100 invites, 15 registered, 10 paying", owner:"Whole team", target:"5 per week", actual:"5.2/week avg", status:"on-track", commentary:"Maintain cadence." },
-      { area:"Sales & Programs", goal:"CRM Updates — Deal board updated Fridays; sequences for Inbound, Outbound, and Warm leads", owner:"Whole team", target:"15", actual:"7", status:"in-progress", commentary:"" },
-      { area:"Community & Courses", goal:"Fill course seats for Foundations and 3VQ — Goal: Foundations (22), 3VQ (8)", owner:"Daniel / Donna / Martha / Jim", target:"1 in progress", actual:"Complete", status:"complete", commentary:"" },
-      { area:"Community & Courses", goal:"3VQ CoP renewals — Goal: 10", owner:"Daniel / Martha", target:"1 webinar", actual:"Complete", status:"complete", commentary:"" },
-      { area:"Community & Courses", goal:"Full transition from Mighty Networks to Circle w/ communication plan", owner:"Martha", target:"Complete", actual:"Complete", status:"complete", commentary:"" },
-      { area:"Community & Courses", goal:"Schedule May/June assessment trainings", owner:"Daniel / Martha / Michael", target:"Complete", actual:"In progress", status:"in-progress", commentary:"" },
-      { area:"Community & Courses", goal:"Send details for September in-person gathering", owner:"Martha / Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Carry forward from March." },
-      { area:"Marketing", goal:"Wrap up Brand Messaging Sprint", owner:"S-team / Hootie", target:"Complete", actual:"Complete", status:"complete", commentary:"Role assignments documented and shared with team." },
-      { area:"Marketing", goal:"Draft pitch deck and sales narrative, including what a partnership would look like", owner:"Eric / Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Monthly cadence set — 2nd Tuesday of each month." },
-      { area:"Marketing", goal:"Create full layout for website", owner:"Lana / Daniel / Subcontractor", target:"", actual:"", status:"not-started", commentary:"" },
-      { area:"Marketing", goal:"Figure out social media accounts", owner:"Martha", target:"", actual:"", status:"not-started", commentary:"" },
-      { area:"Marketing", goal:"Pull together all contacts into a master file for mailing list", owner:"Martha / Daniel", target:"", actual:"", status:"not-started", commentary:"" },
-      { area:"Operations & People", goal:"Design internship and onboarding for Orion Kaufusi", owner:"Daniel", target:"", actual:"", status:"not-started", commentary:"" },
-      { area:"Operations & People", goal:"Delegate more responsibility to Martha and Eric", owner:"Daniel", target:"", actual:"", status:"not-started", commentary:"" },
-      { area:"Finances", goal:"Revenue Goal: $33,822", owner:"All", target:"$33,822", actual:"", status:"not-started", commentary:"" }
+    month:"May 2026", format:"plan",
+    org:"Seven Generations Leadership, Inc.",
+    summary:null,
+    goals:[
+      {area:"Offerings",goal:"Leader as Coach Course",subgoals:"Create course outline, exercises, and media needs. Identify platform for course.",target:0.5,actual:null,team:"Donna, Julie, Vernu, Daniel",updates:null},
+      {area:"Offerings",goal:"TED* Assessment (Validate, platform, test)",subgoals:"Complete first draft scoring logic. Input into assessment tool. Share with Assessment task force for feedback.",target:0.75,actual:null,team:"Michael, Daniel",updates:null},
+      {area:"Offerings",goal:"Living with TED* course",subgoals:"Decide on course topic and format(s). Create first draft course outline.",target:0.25,actual:null,team:"Vernu, Daniel",updates:null},
+      {area:"Offerings",goal:"3VQ Workshop redesign and Certification redesign",subgoals:"Redesign the 3VQ workshop based on feedback from the Healthcare workshop. Redesign the 3VQ certification experience based on April Certification.",target:0.4,actual:null,team:"Barry, Jennifer, Jim, Daniel",updates:null},
+      {area:"Revenue",goal:"Organization customers by August 30",subgoals:null,target:8,actual:1,team:"Daniel, Eric",updates:null},
+      {area:"Revenue",goal:"Whole team Sales Meetings",subgoals:null,target:30,actual:null,team:"Daniel, Eric, Barry",updates:null},
+      {area:"Marketing",goal:"New website launch",subgoals:"Build pages for new website based on new course and organization offerings. Optimize with SEO. Launch in June after testing period.",target:0.85,actual:null,team:"Ky, Lana, Daniel",updates:null},
+      {area:"Marketing",goal:"Create pitch deck",subgoals:"Build 3-5 slide pitch deck based on messaging sprint.",target:1.0,actual:null,team:"Eric, Daniel",updates:null},
+      {area:"Marketing",goal:"Event calendaring",subgoals:"Create calendar for events for the rest of the year, including workshops, webinars, and courses.",target:1.0,actual:null,team:"Eric, Daniel",updates:null}
     ],
-    nextMonth: null,
-    nextMonthGoals: [],
-    financials: { note:"Financial data will be added once actuals are available.", rows:[] }
+    financials:{note:"Financial data will be added once actuals are available.",rows:[]}
   },
   {
-    month: "March 2026",
-    org: "Seven Generations Leadership, Inc.",
-    summary: "March marked a foundational month as we aligned the team around shared priorities and launched key infrastructure. Product work is underway on the TED* Sandbox. Sales pipeline is being built. CRM selection is complete and Pipedrive is live with initial contacts.",
-    goals: [
-      { area:"Product Development", goal:"Create new outline for 3VQ Certification", owner:"Daniel", target:"Complete", actual:"", status:"in-progress", commentary:"Draft outline started; needs one more revision before final." },
-      { area:"Product Development", goal:"Kick off TED* Sandbox (10 guided prompts, 3 tools)", owner:"Daniel / Barry", target:"Complete", actual:"", status:"in-progress", commentary:"Initial prompts drafted. Barry reviewing. 3 tools scoped." },
-      { area:"Product Development", goal:"Updated branding guidelines for brand refresh", owner:"Lana C.", target:"Complete", actual:"", status:"not-started", commentary:"Pending Lana's availability — carrying forward to April." },
-      { area:"Product Development", goal:"Get responses for TED* Assessment", owner:"Michael M.", target:"150 responses", actual:"42 responses", status:"at-risk", commentary:"At 42 responses as of month end. Outreach plan needed in April." },
-      { area:"Sales & Programs", goal:"Enroll paying participants — Foundations Coaching", owner:"Daniel / Martha", target:"17", actual:"12", status:"in-progress", commentary:"12 enrolled. 3 more in active conversations." },
-      { area:"Sales & Programs", goal:"Enroll paying participants — 3VQ Certification", owner:"Daniel / Jim", target:"7", actual:"4", status:"in-progress", commentary:"4 enrolled. 2 pending final decision." },
-      { area:"Sales & Programs", goal:"Community of Practice recertification follow-up", owner:"Martha / Daniel", target:"6 people", actual:"6 people", status:"complete", commentary:"All 6 contacted and recertified. Closed." },
-      { area:"Sales & Programs", goal:"Sales calls", owner:"Eric / Daniel", target:"5 per week", actual:"5.2/week avg", status:"on-track", commentary:"Averaging 5.2 calls/week across the month." },
-      { area:"Sales & Programs", goal:"Identify potential org customers", owner:"Eric", target:"10", actual:"7", status:"in-progress", commentary:"7 identified. 3 more in research phase." },
-      { area:"Marketing & Systems", goal:"Choose CRM and upload initial contacts", owner:"Daniel / Eric", target:"Complete", actual:"Complete", status:"complete", commentary:"Pipedrive selected. Initial contacts uploaded." },
-      { area:"Marketing & Systems", goal:"Draft core sales narrative", owner:"Daniel / Eric", target:"Complete", actual:"Complete", status:"complete", commentary:"One-pager drafted and reviewed by team." },
-      { area:"Marketing & Systems", goal:"Website audit", owner:"Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Audit complete. Change list documented and shared." },
-      { area:"Marketing & Systems", goal:"Social account audit", owner:"Martha", target:"Complete", actual:"In progress", status:"in-progress", commentary:"Accounts identified. Access recovery for 2 accounts still in progress." },
-      { area:"Operations & People", goal:"Contract with graphic design student", owner:"Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Contract signed." },
-      { area:"Operations & People", goal:"Divide up roles", owner:"Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Role assignments documented and shared with team." },
-      { area:"Operations & People", goal:"Create cadence for monthly strategy meeting", owner:"Daniel", target:"Complete", actual:"Complete", status:"complete", commentary:"Monthly cadence set — 2nd Tuesday of each month." }
+    month:"April 2026", format:"actuals",
+    org:"Seven Generations Leadership, Inc.",
+    summary:"April was a great month. We kicked off the TED* Foundations and 3VQ Certification courses this month. We are using other facilitators. We wrapped our brand messaging sprint. We're working on the website and making progress on it. Eric and I attended a conference. Eric and I are making a trip to Dallas in May to meet some key people. The assessment is progressing.",
+    goals:[
+      {area:"Product Development",goal:"Finish new Outline for 3VQ Certification",owner:"Daniel / Jim / Jennifer",target:"Complete",actual:"Jim, Jennifer, and Donna created a 4-day outline of the certification. We had 9 people in the class.",status:"complete",commentary:"Successful 4-day run through in April. Goal is to design the new course by June/July."},
+      {area:"Product Development",goal:"Build algorithm and test assessment in new platform",owner:"Daniel / Michael",target:"",actual:"Algorithm built",status:"in-progress",commentary:"Need to refine algorithm."},
+      {area:"Product Development",goal:"Identify categories of tools and build 5-6",owner:"Barry / Daniel",target:"Complete",actual:"",status:"complete",commentary:""},
+      {area:"Product Development",goal:"Design the May Healthcare workshop",owner:"Daniel / Barry / Heather",target:"Complete",actual:"42 responses",status:"complete",commentary:"Carry forward from March."},
+      {area:"Product Development",goal:"Create a formal outline for Leader as Coach",owner:"Donna / Julie",target:"150 responses",actual:"12",status:"in-progress",commentary:"Carry forward. Need outreach plan."},
+      {area:"Sales & Programs",goal:"Organizational partnerships - Goal: 2 deals closed, 3 proposals",owner:"Daniel / Donna / Eric",target:"17",actual:"4",status:"in-progress",commentary:"Close 3 conversations in pipeline."},
+      {area:"Sales & Programs",goal:"Weekly prospect meetings - Goal: 5/week",owner:"Daniel / Eric",target:"7",actual:"6 people",status:"complete",commentary:"Close 2 pending decisions."},
+      {area:"Sales & Programs",goal:"Personal invitations to May workshop - Goal: 100 invites, 15 registered, 10 paying",owner:"Whole team",target:"5 per week",actual:"5.2/week avg",status:"on-track",commentary:"Maintain cadence."},
+      {area:"Sales & Programs",goal:"CRM Updates - Deal board updated Fridays; sequences for Inbound, Outbound, and Warm leads",owner:"Whole team",target:"15",actual:"7",status:"in-progress",commentary:""},
+      {area:"Community & Courses",goal:"Fill course seats for Foundations and 3VQ - Goal: Foundations (22), 3VQ (8)",owner:"Daniel / Donna / Martha / Jim",target:"1 in progress",actual:"Complete",status:"complete",commentary:""},
+      {area:"Community & Courses",goal:"3VQ CoP renewals - Goal: 10",owner:"Daniel / Martha",target:"1 webinar",actual:"Complete",status:"complete",commentary:""},
+      {area:"Community & Courses",goal:"Full transition from Mighty Networks to Circle w/ communication plan",owner:"Martha",target:"Complete",actual:"Complete",status:"complete",commentary:""},
+      {area:"Community & Courses",goal:"Schedule May/June assessment trainings",owner:"Daniel / Martha / Michael",target:"Complete",actual:"In progress",status:"in-progress",commentary:""},
+      {area:"Community & Courses",goal:"Send details for September in-person gathering",owner:"Martha / Daniel",target:"Complete",actual:"Complete",status:"complete",commentary:"Carry forward from March."},
+      {area:"Marketing",goal:"Wrap up Brand Messaging Sprint",owner:"S-team / Hootie",target:"Complete",actual:"Complete",status:"complete",commentary:"Role assignments documented and shared with team."},
+      {area:"Marketing",goal:"Draft pitch deck and sales narrative, including what a partnership would look like",owner:"Eric / Daniel",target:"Complete",actual:"Complete",status:"complete",commentary:"Monthly cadence set - 2nd Tuesday of each month."},
+      {area:"Marketing",goal:"Create full layout for website",owner:"Lana / Daniel / Subcontractor",target:"",actual:"",status:"not-started",commentary:""},
+      {area:"Marketing",goal:"Figure out social media accounts",owner:"Martha",target:"",actual:"",status:"not-started",commentary:""},
+      {area:"Marketing",goal:"Pull together all contacts into a master file for mailing list",owner:"Martha / Daniel",target:"",actual:"",status:"not-started",commentary:""},
+      {area:"Operations & People",goal:"Design internship and onboarding for Orion Kaufusi",owner:"Daniel",target:"",actual:"",status:"not-started",commentary:""},
+      {area:"Operations & People",goal:"Delegate more responsibility to Martha and Eric",owner:"Daniel",target:"",actual:"",status:"not-started",commentary:""},
+      {area:"Finances",goal:"Revenue Goal: $33,822",owner:"All",target:"$33,822",actual:"",status:"not-started",commentary:""}
     ],
-    nextMonth: "April 2026",
-    nextMonthGoals: [
-      { area:"Product Development", goal:"Create new outline for 3VQ Certification (carry forward)", owner:"Daniel", target:"Complete", notes:"Carry forward from March." },
-      { area:"Product Development", goal:"3VQ 101 workshop outline for April/May showcase", owner:"Daniel", target:"Complete", notes:"" },
-      { area:"Product Development", goal:"Assessment: refine item set, scoring logic, select platform", owner:"Michael M.", target:"Complete", notes:"" },
-      { area:"Product Development", goal:"Updated branding guidelines for brand refresh (carry forward)", owner:"Lana C.", target:"Complete", notes:"Carry forward from March." },
-      { area:"Product Development", goal:"Get TED* Assessment responses — outreach push", owner:"Michael M.", target:"150 responses", notes:"Carry forward. Outreach plan required." },
-      { area:"Sales & Programs", goal:"Close Foundations Coaching pipeline conversations", owner:"Daniel / Martha", target:"17 enrolled", notes:"3 conversations to close." },
-      { area:"Sales & Programs", goal:"Enroll paying participants — 3VQ Certification", owner:"Daniel / Jim", target:"7 enrolled", notes:"2 pending decisions to close." },
-      { area:"Sales & Programs", goal:"Sales calls", owner:"Eric / Daniel", target:"5 per week", notes:"Maintain cadence." },
-      { area:"Sales & Programs", goal:"Expand org customer pipeline", owner:"Eric", target:"15 identified", notes:"" },
-      { area:"Marketing & Systems", goal:"Case study — at least one in progress", owner:"Daniel / Eric", target:"1 in progress", notes:"" },
-      { area:"Marketing & Systems", goal:"Free webinar tied to certification/coaching", owner:"Martha", target:"1 webinar", notes:"" },
-      { area:"Marketing & Systems", goal:"Brand messaging sprint", owner:"Daniel / Lana", target:"Complete", notes:"" },
-      { area:"Marketing & Systems", goal:"LinkedIn editorial calendar", owner:"Martha", target:"Complete", notes:"" },
-      { area:"Marketing & Systems", goal:"Social account access recovery (carry forward)", owner:"Martha", target:"Complete", notes:"Carry forward from March." }
-    ],
-    financials: { note:"Financial data will be added once actuals are available.", rows:[] }
+    financials:{note:"Financial data will be added once actuals are available.",rows:[]}
   }
 ];
-
-function buildAllMonths() {
-  const all = [...REPORTS];
-  REPORTS.forEach(r => {
-    if (r.nextMonth && r.nextMonthGoals && r.nextMonthGoals.length) {
-      if (!all.some(x => x.month === r.nextMonth)) {
-        all.unshift({
-          month: r.nextMonth,
-          org: r.org,
-          planned: true,
-          summary: null,
-          goals: r.nextMonthGoals,
-          financials: { note:"", rows:[] }
-        });
-      }
-    }
-  });
-  const monthOrder = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-  return all.sort((a,b) => {
-    const parse = m => { const [mn,yr] = m.split(" "); return parseInt(yr)*12 + monthOrder.indexOf(mn); };
-    return parse(b.month) - parse(a.month);
-  });
-}
 </script>
 
 <header class="site-header">
-  <div class="brand">Power of <span>TED*</span> &nbsp;·&nbsp; Seven Generations Leadership</div>
+  <div class="brand">Power of <span>TED*</span> &nbsp;&middot;&nbsp; Seven Generations Leadership</div>
   <div class="month-switcher">
     <label>Month</label>
     <select id="month-select" onchange="loadReport(this.value)"></select>
@@ -208,6 +172,7 @@ function buildAllMonths() {
 
 <section class="hero">
   <div class="hero-inner">
+    <div id="hero-badge"></div>
     <div class="month-label" id="hero-month"></div>
     <h1 id="hero-title"></h1>
     <p id="hero-summary"></p>
@@ -230,21 +195,141 @@ function buildAllMonths() {
 <section class="section" id="financials">
   <div class="section-inner">
     <h2>Financial Performance</h2>
-    <p class="fin-note" id="fin-note"></p>
-    <div id="fin-body" style="margin-top:1rem;"></div>
+    <div id="fin-body"></div>
   </div>
 </section>
 
 <footer><span id="footer-text"></span></footer>
 
 <script>
-const STATUS_META = {
-  "complete":    {cls:"status-complete",    label:"✅ Complete"},
-  "on-track":    {cls:"status-on-track",    label:"🟢 On Track"},
-  "in-progress": {cls:"status-in-progress", label:"🟡 In Progress"},
-  "at-risk":     {cls:"status-at-risk",     label:"🔴 At Risk"},
-  "carry":       {cls:"status-carry",       label:"⏭ Carry Fwd"},
-  "not-started": {cls:"status-not-started", label:"— Not Started"}
+var STATUS_META={
+  "complete":{cls:"status-complete",label:"✅ Complete"},
+  "on-track":{cls:"status-on-track",label:"🟢 On Track"},
+  "in-progress":{cls:"status-in-progress",label:"🟡 In Progress"},
+  "at-risk":{cls:"status-at-risk",label:"🔴 At Risk"},
+  "carry":{cls:"status-carry",label:"⏭ Carry Fwd"},
+  "not-started":{cls:"status-not-started",label:"— Not Started"}
 };
 
-function badge(s){const m=STATUS_
+function badge(s){var m=STATUS_META[s]||STATUS_META["not-started"];return'<span class="status '+m.cls+'">'+m.label+'</span>';}
+
+function groupByArea(arr){var map={};arr.forEach(function(g){var a=(g.area||"Other").trim();if(!map[a])map[a]=[];map[a].push(g);});return map;}
+
+function esc(s){if(s==null)return'';return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function progressInfo(target,actual){
+  var isCount=(target>1);
+  if(isCount){
+    var ap=(actual!=null)?Math.min((actual/target)*100,100):0;
+    return{isCount:true,targetPct:100,targetLabel:String(target),actualPct:ap,actualLabel:(actual!=null)?(actual+' / '+target):'—',hasActual:(actual!=null)};
+  }else{
+    var tp=target*100,apc=(actual!=null)?Math.min(actual*100,100):0;
+    return{isCount:false,targetPct:tp,targetLabel:Math.round(target*100)+'%',actualPct:apc,actualLabel:(actual!=null)?(Math.round(actual*100)+'%'):'—',hasActual:(actual!=null)};
+  }
+}
+
+function renderActualsStats(goals){
+  var c={complete:0,"on-track":0,"in-progress":0,"at-risk":0,"not-started":0};
+  goals.forEach(function(g){var s=g.status||"not-started";if(s in c)c[s]++;else c["not-started"]++;});
+  return'<div class="stat-box"><div class="num">'+c.complete+'</div><div class="lbl">Complete</div></div>'
+    +'<div class="stat-box"><div class="num">'+(c["in-progress"]+c["on-track"])+'</div><div class="lbl">In Progress</div></div>'
+    +'<div class="stat-box"><div class="num">'+c["at-risk"]+'</div><div class="lbl">At Risk</div></div>'
+    +'<div class="stat-box"><div class="num">'+c["not-started"]+'</div><div class="lbl">Not Started</div></div>'
+    +'<div class="stat-box"><div class="num">'+goals.length+'</div><div class="lbl">Total Goals</div></div>';
+}
+
+function renderActualsGoals(goals){
+  var groups=groupByArea(goals);
+  return Object.keys(groups).map(function(area){
+    var items=groups[area];
+    var cards=items.map(function(g,i){
+      var parts=[];
+      if(g.owner)parts.push('<span class="meta-item">👤 '+esc(g.owner)+'</span>');
+      if(g.target)parts.push('<span class="meta-item"><strong>Target:</strong> '+esc(g.target)+'</span>');
+      if(g.actual)parts.push('<span class="meta-item"><strong>Actual:</strong> '+esc(g.actual)+'</span>');
+      var meta=parts.length?'<div class="goal-meta">'+parts.join('')+'</div>':'';
+      var comm=(g.commentary&&g.commentary.trim())?'<div class="goal-commentary">'+esc(g.commentary)+'</div>':'';
+      return'<div class="goal-card'+(i%2===1?' alt':'')+'"><div><div class="goal-title">'+esc(g.goal)+'</div>'+meta+comm+'</div><div>'+badge(g.status)+'</div></div>';
+    }).join('');
+    return'<div class="area-group"><div class="area-label">'+esc(area)+'</div>'+cards+'</div>';
+  }).join('');
+}
+
+function renderPlanStats(goals){
+  var areas={};goals.forEach(function(g){areas[g.area]=true;});
+  var aC=Object.keys(areas).length;
+  var wA=goals.filter(function(g){return g.actual!=null;}).length;
+  var avg=Math.round((goals.reduce(function(s,g){return s+(g.target>1?1:g.target);},0)/goals.length)*100);
+  return'<div class="stat-box"><div class="num">'+goals.length+'</div><div class="lbl">Goals Planned</div></div>'
+    +'<div class="stat-box"><div class="num">'+aC+'</div><div class="lbl">Focus Areas</div></div>'
+    +'<div class="stat-box"><div class="num"><span class="accent">'+avg+'%</span></div><div class="lbl">Avg Target</div></div>'
+    +'<div class="stat-box"><div class="num">'+wA+'</div><div class="lbl">Actuals Logged</div></div>';
+}
+
+function renderPlanGoals(goals){
+  var groups=groupByArea(goals);
+  return Object.keys(groups).map(function(area){
+    var items=groups[area];
+    var cards=items.map(function(g,i){
+      var pi=progressInfo(g.target,g.actual);
+      var teamH=g.team?'<div class="plan-team">👥 '+esc(g.team)+'</div>':'';
+      var subH=g.subgoals?'<div class="plan-subgoals">'+esc(g.subgoals)+'</div>':'';
+      var updH=g.updates?'<div class="goal-commentary" style="margin-top:.6rem;padding-top:.5rem;border-top:1px solid var(--light-gray)">'+esc(g.updates)+'</div>':'';
+      var progH='<div class="progress-group">'
+        +'<div class="progress-row"><span class="prog-label">Target</span>'
+        +'<div class="prog-track"><div class="prog-fill prog-target-fill" style="width:'+pi.targetPct.toFixed(1)+'%"></div></div>'
+        +'<span class="prog-value">'+esc(pi.targetLabel)+'</span></div>'
+        +'<div class="progress-row"><span class="prog-label">Actual</span>'
+        +'<div class="prog-track"><div class="prog-fill prog-actual-fill" style="width:'+pi.actualPct.toFixed(1)+'%"></div></div>'
+        +'<span class="prog-value'+((!pi.hasActual)?' empty':'')+'">'+esc(pi.actualLabel)+'</span></div>'
+        +'</div>';
+      return'<div class="plan-card'+(i%2===1?' alt':'')+'"><div class="plan-card-header"><div class="plan-goal-title">'+esc(g.goal)+'</div>'+teamH+'</div>'+subH+progH+updH+'</div>';
+    }).join('');
+    return'<div class="area-group"><div class="area-label">'+esc(area)+'</div>'+cards+'</div>';
+  }).join('');
+}
+
+function renderFinancials(fin){
+  if(!fin||!fin.rows||fin.rows.length===0){
+    var note=(fin&&fin.note)?esc(fin.note):'Actuals will appear here once the Financials sheet is filled in.';
+    return'<div class="fin-placeholder"><div class="fin-icon">📊</div><p><strong>Financial data not yet available</strong>'+note+'</p></div>';
+  }
+  var rows=fin.rows.map(function(r){
+    return'<tr class="'+(r.isTotal?'total':'')+'"><td>'+esc(r.category)+'</td>'
+      +'<td>'+(r.budget!=null?'$'+Number(r.budget).toLocaleString():'—')+'</td>'
+      +'<td>'+(r.actual!=null?'$'+Number(r.actual).toLocaleString():'—')+'</td>'
+      +'<td>'+(r.variance!=null?'$'+Number(r.variance).toLocaleString():'—')+'</td>'
+      +'<td>'+esc(r.notes||'')+'</td></tr>';
+  }).join('');
+  return'<table class="fin-table"><thead><tr><th>Category</th><th>Budget</th><th>Actual</th><th>Variance</th><th>Notes</th></tr></thead><tbody>'+rows+'</tbody></table>';
+}
+
+function loadReport(month){
+  var r=null;
+  for(var i=0;i<REPORTS.length;i++){if(REPORTS[i].month===month){r=REPORTS[i];break;}}
+  if(!r)return;
+  var isPlan=(r.format==='plan');
+  document.getElementById('hero-month').textContent=r.month;
+  document.getElementById('hero-title').textContent=isPlan?'May 2026 Goals & Planning':'April 2026 Monthly Report';
+  document.getElementById('hero-summary').textContent=r.summary||(isPlan?'Planned goals and commitments for May 2026. Actuals will be filled in as the month progresses.':'');
+  document.getElementById('hero-badge').innerHTML=isPlan?'<div class="plan-badge">Planning View</div>':'';
+  document.getElementById('goals-heading').textContent=isPlan?'May 2026 Goals':'April 2026 Goals & Progress';
+  document.getElementById('stat-strip').innerHTML=isPlan?renderPlanStats(r.goals):renderActualsStats(r.goals);
+  document.getElementById('goals-body').innerHTML=isPlan?renderPlanGoals(r.goals):renderActualsGoals(r.goals);
+  document.getElementById('fin-body').innerHTML=renderFinancials(r.financials);
+  document.getElementById('footer-text').textContent='Power of TED* · Seven Generations Leadership, Inc. · '+r.month;
+  document.getElementById('month-select').value=month;
+}
+
+document.addEventListener('DOMContentLoaded',function(){
+  var sel=document.getElementById('month-select');
+  REPORTS.forEach(function(r){
+    var opt=document.createElement('option');
+    opt.value=r.month;opt.textContent=r.month;
+    sel.appendChild(opt);
+  });
+  loadReport(REPORTS[0].month);
+});
+</script>
+</body>
+</html>
